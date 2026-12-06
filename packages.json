@@ -22,6 +22,6 @@
     { "package": "Rtskit", "url": "https://github.com/RGenomicsETL/Rtskit" },
     { "package": "Rzarrs", "url": "https://github.com/RGenomicsETL/Rzarrs" },
     { "package": "XCNV", "url": "https://github.com/RGenomicsETL/XCNV" },
-    { "package": "ducksemantics", "url": "https://github.com/RGenomicsETL/ducksemantics", "subdir": "r/ducksemantics" },
+    { "package": "Rduckclinsemantics", "url": "https://github.com/RGenomicsETL/DuckClinSemantics", "subdir": "r/Rduckclinsemantics" },
     { "package": "rho", "url": "https://github.com/RGenomicsETL/Rho" }
 ]
